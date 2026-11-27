@@ -193,6 +193,13 @@
   .card .open:hover .arr{transform:translateX(3px);}
   .card .open[disabled]{opacity:.4;cursor:not-allowed;}
 
+  /* beta install steps (e.g. TestFlight) */
+  .beta-steps{margin:16px 0 14px;padding-top:13px;border-top:1px solid var(--line-soft);}
+  .beta-steps .mk{font-family:"IBM Plex Mono",monospace;font-size:9.9px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);}
+  .beta-steps ol{margin:8px 0 0;padding-left:18px;font-size:12.15px;line-height:1.6;color:var(--paper);}
+  .beta-steps ol li::marker{color:var(--amber);font-family:"IBM Plex Mono",monospace;font-size:11px;}
+  .beta-steps + .open{margin-top:0;}
+
   /* ============================================================
      COLLAPSIBLE STACK DETAIL
      ============================================================ */
@@ -467,7 +474,15 @@
           </ul>
         </div>
 
-        <a class="open" href="https://testflight.apple.com/join/aNfZ5gWH" target="_blank" rel="noopener">View <span class="arr">→</span></a>
+        <div class="beta-steps">
+          <span class="mk">Try the beta · iPhone / iPad</span>
+          <ol>
+            <li>Install <b>TestFlight</b> from the App Store.</li>
+            <li>Open TestFlight and sign in with your Apple ID.</li>
+            <li>On the same device, tap the link below, then <b>Accept</b> → <b>Install</b>.</li>
+          </ol>
+        </div>
+        <a class="open" href="https://testflight.apple.com/join/aNfZ5gWH" target="_blank" rel="noopener">Join on TestFlight <span class="arr">→</span></a>
       </article>
 
       <article class="card reveal" data-demo="" data-title="AI Voice Call Agent">
